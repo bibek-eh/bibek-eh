@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=220&section=header&text=bibek-eh&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=CSE%20Student%20%7C%20Ethical%20Hacker%20%7C%20Web%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/bibek-eh">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=560&lines=CSE+Student+%7C+Web+Developer;Ethical+Hacker+in+the+making;Building+BSD+Network+Stack+%F0%9F%A7%AA;Learning+C%2C+Java%2C+SQL+every+day;Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=560&lines=CSE+Student+%7C+Web+Developer;Ethical+Hacker+in+the+making;Building+BSD+Network+Stack;Learning+C%2C+Java%2C+SQL+every+day;Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
  
 <img src="https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=0ea5e9" alt="Open to Work"/>
