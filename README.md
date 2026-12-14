@@ -63,7 +63,7 @@ Interactive periodic table web app with element search, side-by-side comparison,
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,java,mysql,html,css,git,github,c++,linux,Operating System" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=c,java,mysql,html,css,git,github,c++,linux" alt="Languages"/>
 
 <br/>
 
